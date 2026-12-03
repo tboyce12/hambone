@@ -28,7 +28,7 @@ if [ -z "$fast_mode" ] || [ ! -f /data/arma3server_x64 ]; then
            $id_server $id_game                 \
            "$STEAM_USERNAME" "$STEAM_PASSWORD" \
            > /home/server/steamcmd.txt
-    /usr/bin/steamcmd +runscript /home/server/steamcmd.txt
+    ~/steam/steamcmd.sh +runscript /home/server/steamcmd.txt
 fi
 
 # Gather mods
@@ -86,4 +86,4 @@ fi
 # Run arma server
 echo "hambone: Running arma server..."
 cd /data
-./arma3-server.sh
+exec ./arma3-server.sh

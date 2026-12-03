@@ -1,7 +1,6 @@
 status: cfn-status
 
 docker-build: docker-ensure-bind-mounts
-	docker pull "steamcmd/steamcmd:alpine"
 	docker pull teamspeak
 	cd docker &&					\
 	SERVER_UID=$$(id -u) SERVER_GID=$$(id -g) docker compose build
